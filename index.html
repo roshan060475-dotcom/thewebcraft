@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Webcraft — Engineering Next-Gen Digital Experiences</title>
+  <meta name="description" content="The Webcraft turns complex ideas into flawless, high-performance web applications." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">T</span>
+        <span class="logo-text">The<span class="accent">Webcraft</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="work.html" class="nav-link">Work</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="contact.html" class="btn btn-outline btn-sm">Hire Us</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html" class="mobile-link">Home</a>
+      <a href="work.html" class="mobile-link">Work</a>
+      <a href="contact.html" class="mobile-link">Contact</a>
+      <a href="contact.html" class="btn btn-outline btn-block">Hire Us</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <canvas id="particleCanvas"></canvas>
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+    <div class="hero-content">
+      <p class="hero-tag reveal">✦ Premium Web Development Studio</p>
+      <h1 class="hero-title reveal">
+        The Webcraft: <span class="gradient-text">Engineering Next-Gen</span> Digital Experiences.
+      </h1>
+      <p class="hero-sub reveal">
+        We turn complex ideas into flawless, high-performance web applications.
+      </p>
+      <div class="hero-cta reveal">
+        <a href="contact.html" class="btn btn-primary magnetic">Let's Craft Your Project</a>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span class="mouse"><span class="wheel"></span></span>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats" id="stats">
+    <div class="stats-inner">
+      <div class="stat reveal">
+        <span class="stat-number" data-target="2">0</span>
+        <span class="stat-label">Successful Projects Launched</span>
+      </div>
+      <div class="stat reveal">
+        <span class="stat-number" data-target="100">0</span>
+        <span class="stat-label">% Client Satisfaction</span>
+      </div>
+      <div class="stat reveal">
+        <span class="stat-number" data-target="24">0</span>
+        <span class="stat-label">/7 Support & Maintenance</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section class="portfolio" id="work">
+    <div class="section-head reveal">
+      <p class="section-eyebrow">✦ The Work</p>
+      <h2 class="section-title">Our <span class="accent">Creations</span></h2>
+    </div>
+    <div class="cards-grid">
+      <article class="tilt-card reveal" data-tilt>
+        <div class="card-visual card-visual-1">
+          <div class="card-grid-overlay"></div>
+          <span class="card-badge">E-Commerce</span>
+          <div class="card-visual-content">
+            <div class="mock-browser">
+              <div class="mock-bar"><span></span><span></span><span></span></div>
+              <div class="mock-body">
+                <div class="mock-line w-60"></div>
+                <div class="mock-line w-40"></div>
+                <div class="mock-cards">
+                  <div class="mock-card"></div>
+                  <div class="mock-card"></div>
+                  <div class="mock-card"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Project Apex</h3>
+          <p class="card-desc">Next-Gen E-Commerce platform with lightning-fast checkout and immersive product experiences.</p>
+          <div class="card-tags">
+            <span>React</span><span>Node.js</span><span>Stripe</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="tilt-card reveal" data-tilt>
+        <div class="card-visual card-visual-2">
+          <div class="card-grid-overlay"></div>
+          <span class="card-badge">FinTech</span>
+          <div class="card-visual-content">
+            <div class="mock-dashboard">
+              <div class="mock-sidebar">
+                <div class="mock-dot"></div>
+                <div class="mock-dot"></div>
+                <div class="mock-dot"></div>
+                <div class="mock-dot"></div>
+              </div>
+              <div class="mock-main">
+                <div class="mock-line w-50"></div>
+                <div class="mock-chart">
+                  <div class="mock-bar bar-1"></div>
+                  <div class="mock-bar bar-2"></div>
+                  <div class="mock-bar bar-3"></div>
+                  <div class="mock-bar bar-4"></div>
+                  <div class="mock-bar bar-5"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Nova Ledger</h3>
+          <p class="card-desc">FinTech dashboard with real-time analytics, secure transactions, and beautiful data visualization.</p>
+          <div class="card-tags">
+            <span>Vue</span><span>D3.js</span><span>PostgreSQL</span>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="section-cta reveal">
+      <a href="work.html" class="btn btn-outline magnetic">View All Work</a>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner" id="contact">
+    <div class="cta-glow"></div>
+    <h2 class="cta-title reveal">Start Your <span class="accent">Webcraft</span> Journey</h2>
+    <p class="cta-sub reveal">Have an idea? Let's build something extraordinary together.</p>
+    <div class="cta-actions reveal">
+      <a href="contact.html" class="btn btn-primary magnetic">Contact Us</a>
+      <a href="https://wa.me/919342879005" target="_blank" rel="noopener" class="btn btn-outline magnetic">WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">T</span>
+        <span class="logo-text">The<span class="accent">Webcraft</span></span>
+      </a>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="work.html">Work</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p class="footer-copy">© 2026 The Webcraft. Crafted with precision & passion.</p>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast">Copied to clipboard!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
